@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası · Atölye Malzeme Takip</title>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header><div class="ic"><a href="./" class="logo"><img src="ikon.png" alt="" width="40" height="40">Atölye Malzeme Takip</a></div></header>
+<main class="ic">
+<h1>Gizlilik Politikası</h1>
+<p class="tarih">Son güncelleme: 6 Aralık 2026</p>
+
+<p>Atölye Malzeme Takip, meslek lisesi bölümlerinin atölye, dolap ve malzemelerini takip etmesi için hazırlanmış bir uygulamadır. Bu sayfa uygulamanın hangi bilgileri sakladığını, neden sakladığını ve bu bilgilerin nasıl silineceğini anlatır.</p>
+
+<h2>Kısaca</h2>
+<ul>
+  <li>Uygulamada reklam, analiz (istatistik) aracı ya da kullanıcı izleme yoktur.</li>
+  <li>E-posta, telefon numarası ya da konum istenmez.</li>
+  <li>Bilgiler satılmaz, üçüncü kişilerle paylaşılmaz.</li>
+  <li>Bir bölüm, bütün verisiyle birlikte uygulamanın içinden silinebilir.</li>
+</ul>
+
+<h2>Saklanan bilgiler</h2>
+<p>Bilgiler, bölümün şifresini bilen öğretmenlerin girdiği kadardır:</p>
+<ul>
+  <li><strong>Bölüm bilgisi:</strong> okul adı, bölüm adı ve bölüm şifresinden türetilen tek yönlü bir anahtar. Şifrenin kendisi saklanmaz.</li>
+  <li><strong>Envanter bilgisi:</strong> atölye, dolap ve malzeme adları, kodları, adetleri, demirbaş numaraları, açıklamalar, sayım ve arıza/bakım kayıtları.</li>
+  <li><strong>Öğretmen adı:</strong> değişiklik geçmişinde “kim yaptı” bilgisi olarak görünmesi için öğretmenin yazdığı ad.</li>
+  <li><strong>Ödünç kayıtları:</strong> malzemenin kime verildiği (ad ve isteğe bağlı sınıf), teslim tarihi ve not. Öğrenci adı girilecekse bunu okulun kendi kuralları içinde yapması öğretmenin sorumluluğundadır; gerekmedikçe ad yerine kısaltma kullanılabilir.</li>
+  <li><strong>Teknik kimlik:</strong> uygulama, sunucuya bağlanmak için cihaza özel, kişiyi tanımlamayan anonim bir kimlik kullanır.</li>
+</ul>
+
+<h2>Kamera</h2>
+<p>Kamera yalnızca dolap ve malzeme etiketlerindeki QR kodları okutmak için kullanılır. Görüntü kaydedilmez ve hiçbir yere gönderilmez.</p>
+
+<h2>Bilgilerin saklandığı yer</h2>
+<p>Veriler Google Firebase (Cloud Firestore) üzerinde, Avrupa Birliği'ndeki (Frankfurt) sunucularda saklanır ve aktarım sırasında şifrelenir. Bir bölümün verisini yalnızca o bölümün şifresini bilenler görebilir ve değiştirebilir. İnternet yokken çalışabilmek için bölüm verisinin bir kopyası ayrıca telefonda tutulur.</p>
+<p>Firebase hizmetinin kendi gizlilik koşulları: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
+
+<h2>Bilgilerin silinmesi</h2>
+<ul>
+  <li>Tek tek kayıtlar (malzeme, dolap, atölye, ödünç vb.) uygulama içinden silinebilir.</li>
+  <li><strong>Bölümün tamamı:</strong> Ayarlar → <em>Bölümü sil</em> bölümünden, bölüm şifresi girilerek kalıcı olarak silinir. Atölyeler, dolaplar, malzemeler, ödünç, sayım, arıza ve değişiklik geçmişi kayıtlarının hepsi sunucudan kaldırılır.</li>
+  <li>Bu telefondaki öğretmen adı ve yerel kopya, Ayarlar → <em>Bu telefonda çıkış yap</em> ile ya da uygulama silinerek kaldırılır.</li>
+</ul>
+
+<h2>Çocukların gizliliği</h2>
+<p>Uygulama öğretmenlerin kullanımı için hazırlanmıştır, öğrencilerin hesap açması gerekmez ve öğrencilerden doğrudan bilgi toplanmaz.</p>
+
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse güncel hali bu sayfada yayımlanır ve yukarıdaki tarih güncellenir.</p>
+
+<h2>İletişim</h2>
+<p>Sorularınız ve silme talepleriniz için <a href="https://github.com/mekatronizm1-coder/atolye-malzeme-takip/issues">destek sayfası</a> üzerinden yazabilirsiniz.</p>
+</main>
+<footer><div class="ic"><a href="./">Destek</a> · <a href="gizlilik.html">Gizlilik Politikası</a></div></footer>
+</body>
+</html>
